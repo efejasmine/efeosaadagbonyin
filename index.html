@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Efeosa Adagbonyin | Full-Stack Developer for AI-Powered Operations</title>
-<meta name="description" content="Full-stack developer building multi-tenant platforms, proof-of-work systems and n8n automations for US field-service, property and franchise businesses. Remote from Lagos, Nigeria.">
+<title>Efeosa Adagbonyin | AI Automation Engineer &amp; Product Builder</title>
+<meta name="description" content="AI automation engineer and product builder. Booking, dispatch, payment and CRM systems in production for US franchise and field-service businesses and for customers across Africa. Remote from Lagos, Nigeria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -127,11 +127,11 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
 <section class="hero" id="top">
   <div>
     <div class="eyebrow">Lagos, Nigeria · Remote for US teams</div>
-    <h1>Full-Stack Developer<br>for <em>AI-Powered Operations</em></h1>
-    <div class="sub">Django · TypeScript · Cloudflare Workers · n8n · GoHighLevel</div>
-    <p>I build the software that field-service, property and franchise businesses run on: <strong>multi-tenant platforms, proof-of-work systems, dispatch tools and AI automations.</strong> Currently shipping for US teams, including a network of Junkluggers franchises.</p>
+    <h1>AI Automation Engineer<br>&amp; <em>Product Builder</em></h1>
+    <div class="sub">n8n · Django · TypeScript · Cloudflare Workers · PostgreSQL</div>
+    <p>I turn stressful business operations into working software: <strong>booking and dispatch platforms, payment flows, CRMs and AI automations</strong> that real customers use. I design the architecture, direct AI-assisted development, and own testing, deployment and support once it’s live.</p>
     <div class="btns"><a href="#work" class="btn">See the work</a><a href="#contact" class="btn ghost">Get in touch</a></div>
-    <div class="badges"><span class="badge">Open to contract &amp; full-time remote</span><span class="badge">Quoted in USD · Milestone billing</span></div>
+    <div class="badges"><span class="badge">Open to full-time remote roles</span><span class="badge">Contract builds in USD</span></div>
   </div>
   <div class="panel">
     <div class="panel-h">Checkable in the code</div>
@@ -139,16 +139,37 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
       <div class="stat hl"><b>289</b><span>Automated tests in the ClearPath backend</span><i>Source: test suite</i></div>
       <div class="stat"><b>70</b><span>Automated checks on Field Agent Pro, type check at 0 errors</span><i>Source: test run</i></div>
       <div class="stat"><b>13</b><span>Franchisees on the Field Agent Pro pilot list; 2 franchises live</span><i>Source: rollout doc</i></div>
-      <div class="stat hl"><b>895 → 125</b><span>Files in the legacy app repo after cleanup (105.6 MB → 1.3 MB)</span><i>Source: repo audit</i></div>
+      <div class="stat hl"><b>0</b><span>Cross-customer data leaks or payment bypasses found in Afrodetty’s external security audit</span><i>Source: audit, Nov 2026</i></div>
     </div>
   </div>
 </section>
 
 <section class="dark" id="work">
   <div class="eyebrow">Selected Work</div>
-  <h2 class="title">Three products,<br><em>built end to end.</em></h2>
-  <p class="lead">Each one was designed, built and shipped by me: architecture, backend, front end, automation and deployment.</p>
+  <h2 class="title">Four products,<br><em>owned end to end.</em></h2>
+  <p class="lead">I owned each one from idea to production: architecture, build, deployment and support. Much of the code was written with AI-assisted development under my direction and review.</p>
   <div class="cases">
+
+    <div class="case">
+      <span class="flag">Live · Taking bookings</span>
+      <div class="cl">
+        <div class="label">Event ticketing &amp; payments · Django REST + Next.js</div>
+        <h3 class="cname">Afrodetty — Event Ticketing &amp; Planning for Africa</h3>
+        <div class="blk"><b>The idea</b><p>One place for people across Africa and the diaspora to buy event tickets, ticket-and-stay packages, stays and add-ons, and to plan weddings, birthdays, conferences and other events.</p></div>
+        <div class="blk"><b>Built</b><p>The backend, website and admin, built alone. Customers pay by card (Flutterwave), by direct bank transfer with receipt upload and owner approval, or in crypto (USDT/BTC) with on-chain checks. Every card payment is re-verified with the provider before an order is marked paid. It also has monthly payment plans, referrals and reward points, two-factor sign-in for staff, and an error alert system that shows the customer a reference and emails me the same one.</p></div>
+        <div class="blk"><b>Status</b><p>An external security audit (Nov 2026) found no cross-customer data access, payment bypass or oversold tickets in what it tested. Live and taking bookings for the December 2026 season in Lagos.</p></div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Django 5 + DRF</span><span class="tag">PostgreSQL</span><span class="tag">Redis · Celery</span><span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">Cloudflare Workers</span><span class="tag">Flutterwave</span></div>
+        <div class="links"><a class="pb" href="https://afrodetty.com" target="_blank" rel="noopener noreferrer">View Live</a></div>
+      </div>
+      <div class="cr">
+        <div class="rt">What’s inside</div>
+        <div class="row"><b>3</b><span>Payment methods (card, bank transfer, crypto), each verified before an order counts as paid</span></div>
+        <div class="row"><b>Alerts</b><span>Customers see where an error happened and a reference; I get an email with the same reference</span></div>
+        <div class="row"><b>2FA</b><span>Required for every staff account; payment approvals are written to an audit log</span></div>
+        <div class="row"><b>2–10</b><span>Monthly payment plans, fully paid 30 days before the event</span></div>
+        <div class="row"><b>Local</b><span>Event dates shown in the venue’s time zone, so buyers in the US see the right day</span></div>
+      </div>
+    </div>
 
     <div class="case">
       <span class="flag">Newest · Pre-launch</span>
@@ -178,9 +199,9 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
         <div class="label">Multi-tenant platform · Cloudflare Workers + n8n</div>
         <h3 class="cname">Field Agent Pro — Platform for Junkluggers Franchises</h3>
         <div class="blk"><b>Problem</b><p>Junkluggers ran on a single-business app next to a half-finished multi-tenant portal. Onboarding a franchise took five manual steps, booking emails were keyed in by hand, and owners had no dispatch or reporting view.</p></div>
-        <div class="blk"><b>Built</b><p>One platform for every franchise: any name.fieldagentpro.tech reaches the right franchise, each with its own sheet and n8n workflows. I added the AI photo-estimate driver app (volume, weight, quote), booking emails that create, reschedule and cancel jobs automatically, a dispatch board and insights page for owners, verified Google sign-in sessions, and a hardened Cloudflare Worker. I also audited every n8n workflow and cleaned both code repositories.</p></div>
+        <div class="blk"><b>Built</b><p>One platform for every franchise: any name.fieldagentpro.tech reaches the right franchise, each with its own data and n8n workflows. It started on Google Sheets; when the sheets hit their limits, I moved the data to PostgreSQL. I added the AI photo-estimate driver app (volume, weight, quote), booking emails that create, reschedule and cancel jobs automatically, a dispatch board and insights page for owners, verified Google sign-in sessions, and a hardened Cloudflare Worker. I also audited every n8n workflow and cleaned both code repositories.</p></div>
         <div class="blk"><b>Impact</b><p>Two franchises (Brazos Valley and Junkluggers) run on it today, with 13 franchisees on the pilot list. A full test job ran end to end, from quote and AI estimate through evaluation to the donation stop.</p></div>
-        <div class="tags"><span class="tag">Cloudflare Workers</span><span class="tag">KV</span><span class="tag">TypeScript</span><span class="tag">n8n</span><span class="tag">Google Sign-In</span><span class="tag">Google Sheets</span></div>
+        <div class="tags"><span class="tag">Cloudflare Workers</span><span class="tag">KV</span><span class="tag">TypeScript</span><span class="tag">n8n</span><span class="tag">PostgreSQL</span><span class="tag">Google Sign-In</span></div>
         <div class="links"><a class="pb" href="https://fieldagentpro.tech" target="_blank" rel="noopener noreferrer">View Live</a></div>
       </div>
       <div class="cr">
@@ -222,7 +243,7 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
   <h2 class="title">Other systems,<br><em>briefly.</em></h2>
   <p class="lead">Platforms, rebuilds and automations for clients in the US and abroad. Walkthroughs on request.</p>
   <div class="cards">
-    <div class="card"><div class="label">Full-stack platform · 90 days to live</div><h3>AfroDetty — Travel Booking</h3><p>Django REST and Next.js platform with five product types, an admin dashboard, crypto and card payments, and a 24/7 AI WhatsApp support agent.</p><div class="tg"><span>Django</span><span>Next.js</span><span>PostgreSQL</span><span>Celery</span></div><a href="https://afrodetty.com" target="_blank" rel="noopener noreferrer">View Live →</a></div>
+    <div class="card"><div class="label">Multi-country marketplace · Pre-launch</div><h3>ArtisanMarket — Hire Local Professionals</h3><p>A marketplace for finding and booking plumbers, tailors, tutors and other trades in Nigeria, Ghana, the US and the UK, with quotes, bookings, chat, reviews and subscriptions for professionals. Now going through an independent audit before a pilot.</p><div class="tg"><span>Django</span><span>Next.js</span><span>PostGIS</span><span>Redis</span></div></div>
     <div class="card"><div class="label">Client site · Nuxt 3 + Cloudflare</div><h3>Snowfish Ski &amp; Outdoor</h3><p>Rebuilt a ski shop’s site for its rebrand, with a dual-brand header during the transition. Fixed an image-optimizer failure that only appeared on Cloudflare Workers.</p><div class="tg"><span>Nuxt 3</span><span>TypeScript</span><span>Supabase</span></div><a href="https://snowfishski.com" target="_blank" rel="noopener noreferrer">View Live →</a></div>
     <div class="card"><div class="label">Voice AI · Booking · Payments</div><h3>AI Voice Agent “Anne”</h3><p>An ElevenLabs inbound agent that answers calls, books through Cal.com and takes Stripe deposits with no human involved.</p><div class="tg"><span>ElevenLabs</span><span>n8n</span><span>Stripe</span></div></div>
     <div class="card"><div class="label">CRM · Franchise lead routing</div><h3>Multi-Location Gym CRM</h3><p>Rebuilt a broken GoHighLevel setup into a franchise CRM: round-robin assignment, 1-minute rerouting, 5-minute lead-locking and location-aware calendars, delivered in 5 milestones.</p><div class="tg"><span>GoHighLevel</span><span>Aircall</span><span>Stripe</span></div></div>
@@ -233,9 +254,10 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
 
 <section class="dark" id="skills">
   <div class="eyebrow">Capabilities</div>
-  <h2 class="title">Built to build.<br><em>Wired to automate.</em></h2>
-  <div class="skills" style="margin-top:32px">
-    <div class="sk"><h3>Backend &amp; Platforms</h3><ul><li>Python · Django · Django REST Framework</li><li>PostgreSQL · Redis · Celery · Docker</li><li>JWT, refresh-token rotation, TOTP MFA</li><li>Multi-tenant design · role-based permissions</li><li>Automated testing</li></ul></div>
+  <h2 class="title">Tools I’ve shipped with.<br><em>Learning more every day.</em></h2>
+  <p class="lead">These are the tools behind my live projects. I build with AI as a pair programmer, and I’m studying with freeCodeCamp to write more of the code myself.</p>
+  <div class="skills">
+    <div class="sk"><h3>Backend &amp; Platforms</h3><ul><li>Python · Django · Django REST Framework</li><li>PostgreSQL · Redis · Celery · Docker</li><li>JWT, refresh-token rotation, TOTP MFA</li><li>Multi-tenant design · role-based permissions</li><li>Automated tests · error alerts · audit logs</li></ul></div>
     <div class="sk"><h3>Front End &amp; Edge</h3><ul><li>TypeScript · React · Next.js</li><li>Nuxt 3 / Vue 3 · Tailwind</li><li>Cloudflare Workers · KV · R2</li><li>Installable PWAs</li><li>SEO fundamentals</li></ul></div>
     <div class="sk"><h3>Automation &amp; AI</h3><ul><li>n8n (advanced, self-hosted)</li><li>LLM orchestration: Gemini, OpenAI, OpenRouter</li><li>ElevenLabs voice agents</li><li>GoHighLevel CRM architecture</li><li>Stripe · Twilio · Cal.com · Gmail APIs</li></ul></div>
   </div>
@@ -256,7 +278,7 @@ footer{background:var(--deep);padding:30px 80px;display:flex;justify-content:spa
   <div class="cg">
     <div>
       <h2 class="title">Let’s build<br><em>something real.</em></h2>
-      <p>I’m open to contract builds, retainers and full-time remote roles with US teams. For the fastest reply, send the problem you want solved, the tools involved, your timeline and the kind of engagement you have in mind.</p>
+      <p>I’m open to full-time remote roles, contract builds and retainers. For the fastest reply, send the problem you want solved, the tools involved, your timeline and the kind of engagement you have in mind.</p>
       <div class="note">Typical n8n workflow builds run roughly $500–$5,000. Platforms and CRM architecture are quoted per scope. Everything is in USD with milestone billing, and I’m happy to sign an NDA first.</div>
     </div>
     <div>
